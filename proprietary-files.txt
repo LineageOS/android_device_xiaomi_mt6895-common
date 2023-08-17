@@ -289,7 +289,7 @@ vendor/lib64/librpc.so
 vendor/lib64/libviagpsrpc.so
 
 # GNSS (LPPe) - from Pacman B4.1-260813-0941
-system_ext/priv-app/LPPeService/LPPeService.apk|41c9acfb2031aa536784ee12a861ab01f7a6ec36|45bdf43fd39a1970c9f7fb7c98f778690571a794
+system_ext/priv-app/LPPeService/LPPeService.apk|41c9acfb2031aa536784ee12a861ab01f7a6ec36|28c29d88c962ca94832015f1544164e85b5c34f4
 
 # HotwordEnrollment
 product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk
