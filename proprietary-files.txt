@@ -288,6 +288,9 @@ vendor/lib64/mt6895/libmnl.so:vendor/lib64/mt6895/libmnl_mtk.so;SYMLINK=vendor/l
 vendor/lib64/librpc.so
 vendor/lib64/libviagpsrpc.so
 
+# GNSS (LPPe) - from Pacman B4.1-260813-0941
+system_ext/priv-app/LPPeService/LPPeService.apk|41c9acfb2031aa536784ee12a861ab01f7a6ec36
+
 # HotwordEnrollment
 product/priv-app/HotwordEnrollmentOKGoogleRISCV/HotwordEnrollmentOKGoogleRISCV.apk
 product/priv-app/HotwordEnrollmentXGoogleRISCV/HotwordEnrollmentXGoogleRISCV.apk
