@@ -39,6 +39,30 @@
       },
       "revId": "a38898430110332b32ff8f750f3d460a9ea58750",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f87a891c_de1863c9",
+        "filename": "manifest_udfps.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 32222
+      },
+      "writtenOn": "2026-11-20T22:29:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c0771fc_4c37a7fb",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 55
+      },
+      "revId": "a38898430110332b32ff8f750f3d460a9ea58750",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
