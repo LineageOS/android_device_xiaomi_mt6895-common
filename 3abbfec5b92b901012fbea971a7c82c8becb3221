@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e56285c_c8fa3af7",
+        "filename": "BoardConfigCommon.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2026-11-21T21:14:54Z",
+      "side": 1,
+      "message": "Rollback index is 0 on plato OS2.0.218.0.VLQEUXM for boot, vbmeta_system and vendor_vendor",
+      "revId": "3abbfec5b92b901012fbea971a7c82c8becb3221",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
