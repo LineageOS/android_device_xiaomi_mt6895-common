@@ -16,6 +16,24 @@
       "message": "Hi, I am a bit confused why are you not using LPPeService from plato dump?",
       "revId": "206ddddcfe0136ebb06fb52dede4bfae0bb99fda",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6aba1e31_8c078fe1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32222
+      },
+      "writtenOn": "2026-11-21T18:46:07Z",
+      "side": 1,
+      "message": "1. Pacman one is from newer mssi and still supports HIDL and AIDL lbs interface.\n2. Patches are already written for pacman\u0027s LPPeService.\n3. We use already use ImsService and GbaService from same pacman build anyway.\n4. I tested it and it works fine.\n\nWhy would I spend time adapting patches to plato\u0027s one when the same LPPeService from pacman is clean, recent and works pretty much everywhere?",
+      "parentUuid": "fb46357e_638ebd35",
+      "revId": "206ddddcfe0136ebb06fb52dede4bfae0bb99fda",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
